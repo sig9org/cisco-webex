@@ -1,0 +1,24 @@
+## Plugin for Notifying Cisco Webex from Dify
+
+**Author:** sig9
+**Version:** 0.0.1
+**Type:** tool
+
+### Overview
+
+[Cisco Webex](https://www.webex.com/) is a comprehensive platform provided by Cisco that integrates essential business communication and collaboration features, including video conferencing, chat, phone calls, file sharing, and large-scale events. It is a tool that enhances team collaboration in a secure environment regardless of location or device, supporting remote and hybrid work. It also features advanced capabilities such as AI-powered noise cancellation and real-time translation. Using this plugin allows you to send messages from Dify to Cisco Webex.
+
+### Configuration
+
+| Item                     | Default | Description                                                                                     |
+|--------------------------|---------|-------------------------------------------------------------------------------------------------|
+| Personal Access Toekn    | -       | Specify the access token for notifying the Webex Bot.                                           |
+| Room ID                  | -       | Please specify the Webex Room ID for the notification destination.                              |
+| Enable Markdown          | True    | Messages will be sent in Markdown format. If invalid, they will be sent   in plain text format. |
+| Messages                 | -       | Enter the message you wish to send.                                                             |
+| Enable Proxy             | False   | Enable this option if you wish to send messages via a proxy.                                    |
+| Proxy address (Optional) | -       | Enter the proxy address. If the proxy is disabled, the entered value will   not be used.        |
+
+### Privacy Policy
+
+This plugin does not collect user information.

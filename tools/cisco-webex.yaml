@@ -1,0 +1,96 @@
+identity:
+  name: "cisco-webex"
+  author: "sig9org"
+  label:
+    en_US: "Cisco Webex"
+    ja_JP: "Cisco Webex"
+    pt_BR: "Cisco Webex"
+    zh_Hans: "Cisco Webex"
+description:
+  human:
+    en_US: "Send a message to Cisco Webex."
+    ja_JP: "Cisco Webexへメッセージを送信します。"
+    pt_BR: "Envie uma mensagem para o Cisco Webex."
+    zh_Hans: "向Cisco Webex发送消息。"
+  llm: "Send a message to Cisco Webex."
+parameters:
+  - name: room_id
+    type: string
+    required: true
+    label:
+      en_US: "Room ID"
+      ja_JP: "Room ID"
+      pt_BR: "Room ID"
+      zh_Hans: "Room ID"
+    human_description:
+      en_US: "Please specify the Webex Room ID for the notification destination."
+      ja_JP: "通知先のWebex Room IDを指定してください。"
+      pt_BR: "Especifique o ID da sala Webex para o destino da notificação."
+      zh_Hans: "请指定通知对象的Webex会议室ID。"
+    llm_description: "Please specify the Webex Room ID for the notification destination."
+    form: llm
+  - name: is_markdown
+    type: boolean
+    default: true
+    required: true
+    label:
+      en_US: "Enable Markdown"
+      ja_JP: "Markdownを有効化する"
+      pt_BR: "Ativar Markdown"
+      zh_Hans: "启用Markdown"
+    human_description:
+      en_US: "Messages will be sent in Markdown format. If invalid, they will be sent in plain text format."
+      ja_JP: "メッセージをMarkdown形式で送信します。無効な場合はテキスト形式で送信します。"
+      pt_BR: "As mensagens serão enviadas no formato Markdown. Se inválidas, serão enviadas no formato de texto simples."
+      zh_Hans: "以Markdown格式发送消息。若无效，则以文本格式发送。"
+    llm_description: "Select the format for the message you want to send."
+    form: llm
+  - name: message
+    type: string
+    required: true
+    label:
+      en_US: "Messages"
+      ja_JP: "メッセージ"
+      pt_BR: "Mensagem enviada"
+      zh_Hans: "发送消息"
+    human_description:
+      en_US: "Enter the message you wish to send."
+      ja_JP: "送信メッセージするメッセージを入力します。"
+      pt_BR: "Digite a mensagem que deseja enviar."
+      zh_Hans: "请输入要发送的消息。"
+    llm_description: "Enter the message you wish to send."
+    form: llm
+  - name: is_proxy
+    type: boolean
+    default: false
+    required: true
+    label:
+      en_US: "Enable Proxy"
+      ja_JP: "Proxyを有効化する"
+      pt_BR: "Habilite o proxy"
+      zh_Hans: "启用代理"
+    human_description:
+      en_US: "Enable this option if you wish to send messages via a proxy."
+      ja_JP: "Proxyを経由でメッセージを送信したい場合は有効化します。"
+      pt_BR: "Habilite esta opção se desejar enviar mensagens por meio de um proxy."
+      zh_Hans: "若需通过代理服务器发送消息，请启用此功能。"
+    llm_description: "Enable this option if you wish to send messages via a proxy."
+    form: llm
+  - name: proxy
+    type: string
+    required: false
+    label:
+      en_US: "Proxy address"
+      ja_JP: "Proxyアドレス"
+      pt_BR: "Endereço proxy"
+      zh_Hans: "代理地址"
+    human_description:
+      en_US: "Enter the proxy address. If the proxy is disabled, the entered value will not be used."
+      ja_JP: "Proxyのアドレスを入力します。Proxyが無効設定の場合、入力した値は利用されません。"
+      pt_BR: "Insira o endereço do proxy. Se o proxy estiver desativado, o valor inserido não será utilizado."
+      zh_Hans: "输入代理地址。若代理处于无效状态，则输入的值将不会被使用。"
+    llm_description: "Enter the proxy address. If the proxy is disabled, the entered value will not be used."
+    form: llm
+extra:
+  python:
+    source: tools/cisco-webex.py
