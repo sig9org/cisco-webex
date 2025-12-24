@@ -21,4 +21,4 @@
 
 ### Privacy Policy
 
-This plugin does not collect user information.
+Please refer to the [Privacy Policy](PRIVACY.md) for information on how your data is handled when using this plugin.
